@@ -1,0 +1,29 @@
+# Dataset manifest for lohitha0607/rlm-evals
+# Add tasks using: harbor dataset add <org>/<name>
+# Publish using: harbor publish
+
+[dataset]
+name = "lohitha0607/rlm-evals"
+version = "1.0.0"
+description = "Huge tool outputs (40,000-line logs): can a coding agent find the answer at the start, middle, end, or scattered? Companion tasks to the rlm-evals study of tail vs head+tail vs RLM-style output handling."
+keywords = [ "long-context", "tool-output", "agents", "rlm", "context-rot",]
+[[dataset.authors]]
+name = "Lohitha"
+
+
+[[tasks]]
+name = "lohitha0607/rlm-count-500s"
+digest = "sha256:38abecec74ce2b036b2b8d1bdb61be68465643b7f3a11cdd2a52f4d9e5b276b2"
+
+[[tasks]]
+name = "lohitha0607/rlm-failing-test"
+digest = "sha256:5377f352f10eb42b85825559af232e5bad131442d32e3f3a8555e330d29c7d30"
+
+[[tasks]]
+name = "lohitha0607/rlm-final-deploy"
+digest = "sha256:3b531ac4f4aa7388b474c362111a59d0a3ee14daf08f5cc957fc1fb30395c83c"
+
+[[tasks]]
+name = "lohitha0607/rlm-first-error"
+digest = "sha256:79d20523107cbc7e96ebd08c8828e24a861fd1164a58840026c4a648e500b866"
+

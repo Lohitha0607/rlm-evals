@@ -2,10 +2,10 @@ schema_version = "1.4"
 artifacts = []
 
 [task]
-name = "rlm-evals/failing-test"
+name = "lohitha0607/rlm-failing-test"
 version = "1.0.0"
-description = "rlm-evals task: failing-test"
-keywords = []
+description = "Find the single failing test in a huge test-suite output (answer in the middle)"
+keywords = ["long-context", "tool-output", "agents", "rlm"]
 [[task.authors]]
 name = "Lohitha"
 

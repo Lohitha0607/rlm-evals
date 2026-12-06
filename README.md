@@ -13,6 +13,13 @@ This project compares three ways, as Harbor tasks with exact-answer graders.
 - **natural** (`--ak filter=on`): a normal `shell` tool. Agents may filter at the source (`> file`, `| grep`), so huge outputs may never reach the model.
 - **no-filter** (`--ak filter=off`): tools `run` (no pipes, redirects or chaining) and `write_file`, so a huge output always comes back through the mode's handler, like an MCP tool returning a big blob.
 
+## Run the tasks yourself (Harbor Hub)
+The 4 tasks are published as [`lohitha0607/rlm-evals`](https://hub.harborframework.com/datasets/lohitha0607/rlm-evals):
+
+```
+harbor run -d lohitha0607/rlm-evals -a <agent> -m <model>
+```
+
 ## Experiments
 1. **Controlled:** one small agent with a switch for A / B / C. Same model, tools and prompt; only the output handling changes.
 2. **Real agents:** goose (A today, B after #12704) vs pi vs Prime Agent (an RLM agent; Harbor adapter in harbor-framework/harbor#4419). pi vs Prime Agent is the fairest pair, since Prime Agent grew out of pi and adds the RLM REPL.

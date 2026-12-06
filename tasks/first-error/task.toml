@@ -2,10 +2,10 @@ schema_version = "1.4"
 artifacts = []
 
 [task]
-name = "rlm-evals/first-error"
+name = "lohitha0607/rlm-first-error"
 version = "1.0.0"
-description = "Find the first error in a huge build output"
-keywords = []
+description = "Find the first error code in a huge build output (answer near the start)"
+keywords = ["long-context", "tool-output", "agents", "rlm"]
 [[task.authors]]
 name = "Lohitha"
 
