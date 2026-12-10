@@ -33,6 +33,7 @@ Experiment 1 ran each task × mode 5 times with free Nemotron 3.5 Super; Experim
 | `failing-test` | middle (line 20,519 of 40,003; the summary only gives the count) | A and B fail, C succeeds |
 | `final-deploy` | end (the `(live)` line; earlier deploys were rolled back) | control: all succeed |
 | `count-500s` | scattered (count status-500 requests in one hour across 40,000 lines) | needs every line: A and B fail unless the agent reruns with a filter; C can count with code |
+| `first-error-visible` | start, but inside a short head + tail preview (line 5 of 40,001; the misleading error is 5 lines from the end) | added 10 Dec 2026 for [goose #12704](https://github.com/aaif-goose/goose/issues/12704): paired with `first-error`, it separates "uses what the preview shows" from "searches the saved output"; not part of the experiments below |
 
 Outputs are generated when the box is built and the generator is deleted, so the answer is only in the output itself.
 
